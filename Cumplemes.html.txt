@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi amor ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: 'Georgia', serif;
+    overflow: hidden;
+}
+
+.corazones {
+    position: absolute;
+    font-size: 25px;
+    animation: flotar 6s infinite;
+}
+
+@keyframes flotar {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+
+.carta {
+    background: white;
+    width: 85%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+    text-align: center;
+}
+
+h1 {
+    color: #d6336c;
+}
+
+p {
+    color: #444;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+button {
+    background: #d6336c;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#mensaje {
+    display: none;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="carta">
+
+<h1>Para Cristian ❤️</h1>
+
+<p>
+Un año y medio de nosotros, de momentos que guardaré siempre en mi corazón.
+</p>
+
+<button onclick="abrirCarta()">Abrir mi carta 💌</button>
+
+<div id="mensaje">
+
+<p>
+Amor mío:
+<br><br>
+Gracias por llegar a mi vida y por regalarme tantos momentos hermosos.
+Me encanta tu forma de ser, tu inteligencia y esa manera tan especial
+que tienes de hacerme sonreír.
+<br><br>
+Hoy quiero recordarte lo importante que eres para mí.
+Espero que sigamos construyendo recuerdos, apoyándonos y creciendo juntos.
+<br><br>
+Te quiero muchísimo ❤️
+</p>
+
+<p>
+Siempre tuya,
+<br>
+Damaris 💕
+</p>
+
+</div>
+
+</div>
+
+<script>
+function abrirCarta(){
+document.getElementById("mensaje").style.display="block";
+}
+</script>
+
+<script>
+setInterval(()=>{
+let corazon=document.createElement("div");
+corazon.className="corazones";
+corazon.innerHTML="❤️";
+corazon.style.left=Math.random()*100+"%";
+corazon.style.animationDuration=(3+Math.random()*3)+"s";
+document.body.appendChild(corazon);
+
+setTimeout(()=>{
+corazon.remove();
+},6000);
+
+},500);
+</script>
+
+</body>
+</html>
